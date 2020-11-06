@@ -17,5 +17,9 @@ create Dir:
 `mkdir /var/tmp/zbx-hpmsa/`
 
 
+install:
+
+`./zbx-hpmsa.py install`
+
 
 
